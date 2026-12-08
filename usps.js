@@ -2,15 +2,17 @@
 // @name         USPS Quick Notifications
 // @description  add links to quickly sign up for delivery notifications
 // @namespace    http://tampermonkey.net/
-// @version      4.0
+// @version      4.1
 // @author       Kyle E. Mitchell
 // @homepage     https://userscripts.kemitchell.com
 // @match        https://tools.usps.com/tracking/*
 // ==/UserScript==
 
 const wrapper = document.querySelector('.tn-tools-wrapper')
+
 const emailLink = document.createElement('a')
 emailLink.appendChild(document.createTextNode('E-Mail Notifications'))
+wrapper.appendChild(emailLink)
 emailLink.addEventListener('click', () => {
   const matches = document.evaluate('//a[contains(., "Text & Email Updates")]', document, null, XPathResult.ANY_TYPE, null)
   const match = matches.iterateNext()
@@ -23,10 +25,10 @@ emailLink.addEventListener('click', () => {
   removeLinks()
   emailLink.parentNode.removeChild(emailLink)
 })
-wrapper.appendChild(emailLink)
 
 const textLink = document.createElement('a')
 textLink.appendChild(document.createTextNode('Text Notifications'))
+wrapper.appendChild(textLink)
 textLink.addEventListener('click', () => {
   const matches = document.evaluate('//a[contains(., "Text & Email Updates")]', document, null, XPathResult.ANY_TYPE, null)
   const match = matches.iterateNext()
@@ -38,4 +40,3 @@ textLink.addEventListener('click', () => {
   removeLinks()
   textLink.parentNode.removeChild(textLink)
 })
-wrapper.appendChild(textLink)
