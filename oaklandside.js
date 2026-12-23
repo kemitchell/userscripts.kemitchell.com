@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Streamline Oaklandside
 // @namespace    http://tampermonkey.net/
-// @version      0.14
+// @version      0.15
 // @description  remove cruft
 // @author       Kyle E. Mitchell
 // @match        https://oaklandside.org/20*/*
@@ -29,4 +29,4 @@ const main = document.querySelector('.main-content')
 main.style.width = '100%'
 main.style.color = 'black !important'
 
-document.querySelectorAll('#masthead').style.position = 'inherit'
+document.querySelector('#masthead').style.position = 'inherit'
