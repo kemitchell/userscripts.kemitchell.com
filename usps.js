@@ -6,6 +6,7 @@
 // @author       Kyle E. Mitchell
 // @homepage     https://userscripts.kemitchell.com
 // @match        https://tools.usps.com/tracking/*
+// @run-at       document-idle
 // ==/UserScript==
 
 const wrapper = document.querySelector('.tn-tools-wrapper')
