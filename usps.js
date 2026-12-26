@@ -2,7 +2,7 @@
 // @name         USPS Quick Notifications
 // @description  add links to quickly sign up for delivery notifications
 // @namespace    http://tampermonkey.net/
-// @version      4.1
+// @version      4.2
 // @author       Kyle E. Mitchell
 // @homepage     https://userscripts.kemitchell.com
 // @match        https://tools.usps.com/tracking/*
@@ -23,8 +23,7 @@ emailLink.addEventListener('click', () => {
   document.querySelector('#emailUpdate_email1_0').value = 'kyle@kemitchell.com'
   document.querySelector('#agreedTextUpdates_0').click()
   document.querySelector('#teuButton_0').click()
-  removeLinks()
-  emailLink.parentNode.removeChild(emailLink)
+  emailLink.remove()
 })
 
 const textLink = document.createElement('a')
@@ -38,6 +37,5 @@ textLink.addEventListener('click', () => {
   document.querySelector('#textUpdatePhoneNumber_0').value = '510-712-0933'
   document.querySelector('#agreedTextUpdates_0').click()
   document.querySelector('#teuButton_0').click()
-  removeLinks()
-  textLink.parentNode.removeChild(textLink)
+  textLink.remove()
 })
