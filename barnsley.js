@@ -8,6 +8,7 @@
 // @match        https://www.georgebarnsleyandsons.co.uk/*
 // ==/UserScript==
 
+/* global XPathResult:readable */
 let tries = 0
 const limit = 10
 const handle = setInterval(() => {

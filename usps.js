@@ -9,6 +9,8 @@
 // @run-at       document-idle
 // ==/UserScript==
 
+/* global XPathResult:readable */
+
 const wrapper = document.querySelector('.tn-tools-wrapper')
 
 const emailLink = document.createElement('a')
