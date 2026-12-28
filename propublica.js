@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         Streamline ProPublica
 // @namespace    http://tampermonkey.net/
-// @version      0.7
+// @version      0.8
 // @description  remove promo and other cruft
 // @author       Kyle E. Mitchell
-// @match        https://www.propublica.org/article/*
+// @match        https://www.propublica.org/*
 // ==/UserScript==
 
 const selectors = [
